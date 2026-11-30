@@ -3,7 +3,7 @@ class SolutionBFS {
         vis[row][col] = true;
         Queue<int[]> q = new LinkedList<>();
         q.offer(new int[] { row, col });
-        while (!q.isEmpty()) {
+        while (!q.isEmpty()) { // Time and Space complexity : O(K) 
             row = q.peek()[0];
             col = q.peek()[1];
             q.poll();
@@ -24,7 +24,7 @@ class SolutionBFS {
     }
 
     public int numIslands(char[][] grid) {
-        boolean[][] vis = new boolean[grid.length][grid[0].length];
+        boolean[][] vis = new boolean[grid.length][grid[0].length]; // Space complexity : O(N*M) 
         int count = 0;
         for (int i = 0; i < grid.length; i++) {
             for (int j = 0; j < grid[0].length; j++) {
@@ -37,3 +37,6 @@ class SolutionBFS {
         return count;
     }
 }
+
+// Time complexity : O(N*M) + O(K) = as O(K)<=O(N*M) => O(N*M)
+// Space complexity : O(N*M) + O(K) = as O(K)<=O(N*M) => O(N*M)
