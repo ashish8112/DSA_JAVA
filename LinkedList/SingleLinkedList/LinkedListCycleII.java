@@ -12,6 +12,7 @@ public class Solution { //Brute force
     }
 }
 
+
 public class Solution { //Optimal Approach 
     public ListNode detectCycle(ListNode head) {
         ListNode slow = head;
@@ -20,7 +21,7 @@ public class Solution { //Optimal Approach
         {
             slow=slow.next;
             fast=fast.next.next;
-            if(slow==fast)
+            if(slow==fast) // floyd's cycle ensures that distance from head to entrance of cycle == distance from first meetup of slow and pointer to entrance of cycle 
             {
                 ListNode test = head;
                 while(test!=slow)
