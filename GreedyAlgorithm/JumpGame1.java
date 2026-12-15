@@ -11,3 +11,6 @@ class Solution {
         return max>=nums.length-1? true: false;
     }
 }
+
+// Time Complexity : O(N) 
+// Space compleixy : O(1)
