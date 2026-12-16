@@ -4,7 +4,7 @@ I'm an MCA student preparing for placements. This repo is where I keep every DSA
 
 I learned C and C++ first during my UG. Back then I built linked lists (single, double, circular, polynomial), stacks and queues from scratch with pointers. I picked up Java later, mainly for DSA.
 
-I mostly follow Striver's A2Z sheet, and NeetCode 75 alongside it.
+I mostly follow Striver's A2Z sheet.
 
 LeetCode: https://leetcode.com/ashish-shukla81
 
