@@ -27,3 +27,6 @@ class Solution {
         return image;
     }
 }
+
+// Time complexity : O(M*N) 
+// Space complexity : O(M*N)
