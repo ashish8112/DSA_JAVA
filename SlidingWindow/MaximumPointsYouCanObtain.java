@@ -1,4 +1,4 @@
-class Solution {
+class BruteSolution {
     public int maxScore(int[] cardPoints, int k) {
         int max = 0;
         int i=0;
@@ -17,7 +17,10 @@ class Solution {
     }
 }
 
-class Solution {
+// Time complexity : O(K^2)
+// Space complexity : O(1)
+
+class OptimalSolution {
     public int maxScore(int[] cardPoints, int k) {
         int lsum=0;
         int rsum =0;
@@ -34,3 +37,7 @@ class Solution {
         return maxSum;
     }
 }
+// Time complexity : O(K)
+// Space complexity : O(1)
+
+// Trigger -> Constant window size from left and right 
