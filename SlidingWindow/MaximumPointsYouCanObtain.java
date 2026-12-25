@@ -37,6 +37,26 @@ class OptimalSolution {
         return maxSum;
     }
 }
+
+
+class OptimalSolutionV2 {
+    public int maxScore(int[] cardPoints, int k) {
+        int leftSum = 0;
+        int rightSum = 0;
+        for(int i=0;i<k;i++)
+        leftSum+=cardPoints[i];
+        int maxSum = leftSum;
+        int leftIndex = k-1;
+        for(int i=cardPoints.length-1;i>=cardPoints.length-k;i--)
+        {
+            rightSum+=cardPoints[i];
+            leftSum-=cardPoints[leftIndex--];
+            maxSum=Math.max(maxSum,leftSum+rightSum);
+        }
+        return maxSum;
+
+    }
+}
 // Time complexity : O(K)
 // Space complexity : O(1)
 
