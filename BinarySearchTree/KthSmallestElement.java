@@ -16,3 +16,21 @@ class Solution {
 }
 // Time complexity : O(h+k) if skewed tree and k==n => O(N) 
 // Space complexity : O(h+k) // k for list k==n => O(N) 
+
+class OptimalSolution {
+    public TreeNode inorder(TreeNode root,int k , int [] counter)
+    {
+        if(root==null)
+        return null;
+        TreeNode left = inorder(root.left,k,counter);
+        counter[0]++;
+        if(counter[0]>=k)
+        return counter[0]==k ? root:left;
+        TreeNode right = inorder(root.right,k,counter);
+        return right;
+
+    }
+    public int kthSmallest(TreeNode root, int k) {
+        return inorder(root,k,new int[] {0}).val;
+    }
+}
