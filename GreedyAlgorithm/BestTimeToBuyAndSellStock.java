@@ -10,3 +10,5 @@ class Solution {
       return profit;
     }
 }
+// Time Complexity : O(N) 
+// Space complexity : O(1)
